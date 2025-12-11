@@ -24,14 +24,3 @@ window.addEventListener("scroll", () => {
     });
 });
 
-// Formulário de contato
-document.getElementById("contactForm").addEventListener("submit", function (e) {
-    e.preventDefault();
-
-    const nome = document.getElementById("nome").value;
-
-    document.getElementById("resultado").innerText =
-        `Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`;
-
-    this.reset();
-});
